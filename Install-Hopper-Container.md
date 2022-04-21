@@ -13,7 +13,7 @@ This document is a guide for installing the [Hopper container](https://github.co
  
 ***
 # Install Docker Desktop
-Docker desktop is required to use the Hopper container. instructions are provided on the [Docker website](https://docs.docker.com/desktop/]
+Docker desktop is required to use the Hopper container. instructions are provided on the [Docker website](https://docs.docker.com/desktop/)
 Docker desktop can take a little while to install and a reboot will be necessary to complete installation
 ## Download Hopper container
 The hopper container is downloaded through a terminal (or command prompt)

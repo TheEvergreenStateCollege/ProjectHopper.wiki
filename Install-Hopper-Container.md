@@ -2,9 +2,9 @@ This document is a guide for installing the [Hopper container](url for hopper ge
 
 ***
 
-## Pre-installation
+# Pre-installation
 * it's recommended to have at least 16gb free on your main drive before downloading Hopper
-### Prerequisites for Windows
+## Prerequisites for Windows
 * Virtualization must be enabled for Docker Desktop
     * Check if it's enabled in the task manager under the performance tab
     * If virtualization is not set to enabled it will have to be enabled in your BIOS
@@ -12,13 +12,13 @@ This document is a guide for installing the [Hopper container](url for hopper ge
     * Installation and instructions can be found [here](https://docs.microsoft.com/en-us/windows/wsl/install)
  
 ***
-## Install Docker Desktop
+# Install Docker Desktop
 Docker desktop is required to use the Hopper container. instructions are provided on the [Docker website](https://docs.docker.com/desktop/]
 Docker desktop can take a little while to install and a reboot will be necessary to complete installation
-### Download Hopper container
+## Download Hopper container
 The hopper container is downloaded through a terminal (or command prompt)
 `docker pull sethlei/hopper_ssh`
-## Building the container
+# Building the container
 After installing, head back over to Docker desktop and click “Images” on the left side panel
 
 ![unnamed (3)](https://user-images.githubusercontent.com/7241703/164560546-f48fbe97-7657-43e0-9138-04192609e7aa.png)

@@ -1,4 +1,4 @@
-This document is a guide for installing the [Hopper container] (https://github.com/TheEvergreenStateCollege/ProjectHopper/wiki/Hopper-Container) 
+This document is a guide for installing the [Hopper container](https://github.com/TheEvergreenStateCollege/ProjectHopper/wiki/Hopper-Container) 
 
 ***
 

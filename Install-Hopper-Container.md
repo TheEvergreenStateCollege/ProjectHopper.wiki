@@ -1,4 +1,3 @@
-# Install Hopper Container
 This document is a guide for installing the [Hopper container](url for hopper general wiki page) 
 
 ***

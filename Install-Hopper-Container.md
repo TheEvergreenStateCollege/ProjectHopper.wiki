@@ -3,7 +3,7 @@ This document is a guide for installing the [Hopper container](https://github.co
 ***
 
 # Pre-installation
-* it's recommended to have at least 16gb free on your main drive before downloading Hopper
+* It is recommended to have at least 16gb free on your main drive before downloading Hopper
 ## Prerequisites for Windows
 * Virtualization must be enabled for Docker Desktop
     * Check if it's enabled in the task manager under the performance tab

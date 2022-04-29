@@ -1,0 +1,25 @@
+This document is a guide for installing the [Hopper container](https://hub.docker.com/r/sethlei/hopper_ssh) using Gitpod
+
+***
+## Getting Started
+Github can be used to log in to Gitpod
+* Click "Continue With Github"
+
+![1](https://user-images.githubusercontent.com/7241703/166062253-c18d41c2-42bc-4faa-be44-d315d1bbf2cf.PNG)
+
+* Once signed in create a new workspace
+
+![2](https://user-images.githubusercontent.com/7241703/166062590-f3f145a7-34fa-49ab-a989-1ac24fb05eaa.PNG)
+
+* Gitpod will prompt you to install recommended extensions
+
+![4](https://user-images.githubusercontent.com/7241703/166062904-ab5cb42e-b542-400b-ba3c-7dd168ce0bd3.PNG)
+
+* Once installation is finished, right click the dockerfile and click "Build"
+
+![6](https://user-images.githubusercontent.com/7241703/166063099-c2986c34-4365-4db1-89f5-80c0ef1da7c5.PNG)
+
+* Navigate to the Docker images tab and select a container to run
+
+![image](https://user-images.githubusercontent.com/7241703/166063941-7432ee37-e0f8-472e-b6da-aba18e5316f4.png)
+

@@ -17,3 +17,5 @@ ports:
   - port: 3000
     onOpen: open-preview
 ```
+
+Use this as a base for your .gitpod.yml file

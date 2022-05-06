@@ -1,15 +1,19 @@
 # Getting Started
-The .gitpod.yml file is responsible for configuring your workspace in gitpod
+The .gitpod.yml file is responsible for configuring your workspace in gitpod. A reference can be found [here](https://www.gitpod.io/docs/references/gitpod-yml)
 
-## Minimum requirements
-Open your project directory in a terminal and use `gp init` to generate a .gitpod.yml file
+## Getting Started
+1. In Gitpod, open the Github repository where your docker image resides
+2. In the gitpod terminal type `gp init` to generate a .gitpod.yml file
 
-```image:
-  file: .gitpod.Dockerfile
-
+the default file should look something like this: 
+```
+# List the start up tasks. Learn more https://www.gitpod.io/docs/config-start-tasks/
 tasks:
-  - name: <taskname>
-    init: |
-      <packages 
-      to
-      install>```
+  - init: echo 'init script' # runs during prebuild
+    command: echo 'start script'
+
+# List the ports to expose. Learn more https://www.gitpod.io/docs/config-ports/
+ports:
+  - port: 3000
+    onOpen: open-preview
+```

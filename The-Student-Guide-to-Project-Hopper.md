@@ -33,4 +33,8 @@ Github can be used to log in to Gitpod
 
 ![image](https://user-images.githubusercontent.com/7241703/166063941-7432ee37-e0f8-472e-b6da-aba18e5316f4.png)
 
+## For Computer Science Foundations 
+If you are running Windows or MacOS we recommend you install Logisim directly to your computer
+
+
 

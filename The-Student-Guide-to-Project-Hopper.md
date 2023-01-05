@@ -25,8 +25,7 @@ Advanced Computing, CSF, etc.
 
 ![2](https://user-images.githubusercontent.com/7241703/166062590-f3f145a7-34fa-49ab-a989-1ac24fb05eaa.PNG)
 
-* Gitpod will prompt you to install recommended extensions
-
+* If there are recommended extensions, Gitpod will prompt you to install them
 ![4](https://user-images.githubusercontent.com/7241703/166062904-ab5cb42e-b542-400b-ba3c-7dd168ce0bd3.PNG)
 
 * Once installation is finished, right click the dockerfile and click "Build"

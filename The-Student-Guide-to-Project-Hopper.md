@@ -20,7 +20,8 @@ Github can be used to log in to Gitpod
 
 ![1](https://user-images.githubusercontent.com/7241703/166062253-c18d41c2-42bc-4faa-be44-d315d1bbf2cf.PNG)
 
-* Once signed in create a new workspace and choose the github that holds your container
+* Once signed in create a new workspace and choose the github that holds your container. There should be a container for your program, e.g. 
+Advanced Computing, CSF, etc.
 
 ![2](https://user-images.githubusercontent.com/7241703/166062590-f3f145a7-34fa-49ab-a989-1ac24fb05eaa.PNG)
 

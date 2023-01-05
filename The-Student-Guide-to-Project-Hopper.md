@@ -9,6 +9,9 @@ There are multiple ways to run the Hopper container, for this guide we recommend
 If you haven't already, it's recommended that you make a Github account to use with GitPod
 
 The following is a guide for installing the [Hopper container](https://hub.docker.com/r/sethlei/hopper_ssh) using Gitpod
+### Is gitpod free?
+Yes and no. There is a free tier which will get you 50 hours/month. That is probably enough if you remember to shut down your workspace when you 
+are done or taking a break. You can stop your workspace from the 'hamburger' in the upper left corner of the workspace. You can also upgrade to a paid [student] account for about $5/month
 
 ***
 ## Getting Started

@@ -2,7 +2,7 @@
 Access computer lab software from anywhere and anywhen
 
 ## What is Project Hopper?
-Hopper is a virtual lab environment with the tools you'll need for any Computer Science program at Evergreen
+Hopper is a virtual lab environment with the tools you'll need for any Computer Science program at Evergreen. It uses Gitpod, Github and Docker. Gitpod provides a virtual Linux-based environment for running code. Github provides a virtual file system for storing your code and other files. Gitpod gets the virtual environment from Docker. You don't need to interact directly with Docker, but you can.
 
 ## How to use it
 There are multiple ways to run the Hopper container, for this guide we recommend using [GitPod](https://www.gitpod.io/). 

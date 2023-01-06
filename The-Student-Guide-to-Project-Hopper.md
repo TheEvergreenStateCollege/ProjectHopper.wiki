@@ -6,7 +6,7 @@ Hopper is a virtual lab environment with the tools you'll need for any Computer 
 
 ## How to use it
 There are multiple ways to run the Hopper container, for this guide we recommend using [GitPod](https://www.gitpod.io/). 
-If you haven't already, it's recommended that you make a Github account to use with GitPod
+If you haven't already, it's recommended that you make a Github account to use with GitPod. You can also use Github to create a repository for your portfolio. For many CS programs, the instructors will provide a template that you will clone.
 
 The following is a guide for installing the [Hopper container](https://hub.docker.com/r/sethlei/hopper_ssh) using Gitpod
 ### Is gitpod free?

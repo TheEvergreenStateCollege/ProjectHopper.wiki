@@ -39,5 +39,8 @@ Advanced Computing, CSF, etc.
 ## For Computer Science Foundations 
 If you are running Windows or MacOS we recommend you install Logisim directly to your computer
 
+## Resources
+* [Linux Shell Fundamentals](https://linuxcommand.org/lc3_learning_the_shell.php)
+* [Get started with Git](https://education.github.com/git-cheat-sheet-education.pdf)
 
 

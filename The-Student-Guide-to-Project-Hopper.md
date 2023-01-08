@@ -26,6 +26,7 @@ Github can be used to log in to Gitpod
 * It will take a little bit to initialize the container, once finished you'll be redirected to your linux environment 
 ![3](https://user-images.githubusercontent.com/7241703/211217425-1cd046f9-e818-4cc9-aaa0-6650d1c0a217.png)
 
+* That's it! You're all set to use your container. Your environment is linked to your gitpod account so anything you do to it will be saved to your account
 
 ## For Computer Science Foundations 
 If you are running Windows or MacOS we recommend you install Logisim directly to your computer

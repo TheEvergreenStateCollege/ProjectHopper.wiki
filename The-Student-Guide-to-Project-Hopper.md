@@ -20,21 +20,12 @@ Github can be used to log in to Gitpod
 
 ![1](https://user-images.githubusercontent.com/7241703/166062253-c18d41c2-42bc-4faa-be44-d315d1bbf2cf.PNG)
 
-* Once signed in create a new workspace and choose the github that holds your container. There should be a container for your program, e.g. 
-Advanced Computing, CSF, etc.
+* Once signed in create a new workspace and enter the URL to the container you wish to use (in this case we used the URL to the Shulman container)
+![2](https://user-images.githubusercontent.com/7241703/211217311-c916339b-2e31-4bfe-900f-c6c187c1163a.png)
 
-![2](https://user-images.githubusercontent.com/7241703/166062590-f3f145a7-34fa-49ab-a989-1ac24fb05eaa.PNG)
+* It will take a little bit to initialize the container, once finished you'll be redirected to your linux environment 
+![3](https://user-images.githubusercontent.com/7241703/211217425-1cd046f9-e818-4cc9-aaa0-6650d1c0a217.png)
 
-* If there are recommended extensions, Gitpod will prompt you to install them
-![4](https://user-images.githubusercontent.com/7241703/166062904-ab5cb42e-b542-400b-ba3c-7dd168ce0bd3.PNG)
-
-* Once installation is finished, right click the dockerfile and click "Build"
-
-![6](https://user-images.githubusercontent.com/7241703/166063099-c2986c34-4365-4db1-89f5-80c0ef1da7c5.PNG)
-
-* Navigate to the Docker images tab and select a container to run
-
-![image](https://user-images.githubusercontent.com/7241703/166063941-7432ee37-e0f8-472e-b6da-aba18e5316f4.png)
 
 ## For Computer Science Foundations 
 If you are running Windows or MacOS we recommend you install Logisim directly to your computer

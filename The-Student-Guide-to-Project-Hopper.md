@@ -20,7 +20,8 @@ Github can be used to log in to Gitpod
 
 ![1](https://user-images.githubusercontent.com/7241703/166062253-c18d41c2-42bc-4faa-be44-d315d1bbf2cf.PNG)
 
-* Once signed in create a new workspace and enter the URL to the container you wish to use (in this case we used the URL to the Shulman container)
+* Once signed in create a new workspace and enter the URL to the container you wish to use (in this case we used the URL to the Shulman container
+https://github.com/TheEvergreenStateCollege/ProjectHopper/tree/main/Shulman)
 ![2](https://user-images.githubusercontent.com/7241703/211217311-c916339b-2e31-4bfe-900f-c6c187c1163a.png)
 
 * It will take a little bit to initialize the container, once finished you'll be redirected to your linux environment 
